@@ -7,6 +7,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.54.2](https://github.com/cdviz-dev/cdviz-collector/compare/0.54.1...0.54.2) - 2026-11-29
+
+### Other
+
+- *(deps)* update renovatebot/github-action action to v48 ([#453](https://github.com/cdviz-dev/cdviz-collector/pull/453))
+- *(deps)* update rust crate faster-hex to v2.1.0 ([#452](https://github.com/cdviz-dev/cdviz-collector/pull/452))
+- *(deps)* update rust crate rstest to 0.29 ([#451](https://github.com/cdviz-dev/cdviz-collector/pull/451))
+
 ## [0.54.1](https://github.com/cdviz-dev/cdviz-collector/compare/0.54.0...0.54.1) - 2026-11-21
 
 ### Fixed
