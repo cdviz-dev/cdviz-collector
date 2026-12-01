@@ -1775,7 +1775,7 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "c54e03a951783e8b327515db3f2a2fd0e3bed362a96b066f341ce66ed49b4ead"
 dependencies = [
  "data-encoding",
- "syn 1.0.109",
+ "syn 3.0.10",
 ]
 
 [[package]]
@@ -7700,9 +7700,9 @@ checksum = "0b928f33d975fc6ad9f86c8f283853ad26bdd5b10b7f1542aa2fa15e2289105a"
 
 [[package]]
 name = "vrl"
-version = "0.39.0"
+version = "0.40.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "0ad74a7505d451fdedd1ea3b926c1308aa7cbb41ef23b243044e0121fb64303d"
+checksum = "a98ebcd42ce98058e8051dfa32d6689c98229d60774ea675c2387f6d7b571c68"
 dependencies = [
  "aes 0.9.4",
  "aes-siv",
